@@ -1,0 +1,7 @@
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Assemblies\DMASSS.dll
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.csproj.AssemblyReference.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.GeneratedMSBuildEditorConfig.editorconfig
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.AssemblyInfoInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.AssemblyInfo.cs
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.csproj.CoreCompileInputs.cache
+C:\Program Files (x86)\Steam\steamapps\common\RimWorld\Mods\Dev Mode Above Select Starting Site\Source\obj\Release\DMASSS.dll
